@@ -1,0 +1,33 @@
+.about {
+  padding: 4rem 0 6rem;
+}
+
+.about-inner {
+  max-width: 680px;
+}
+
+.about h1 {
+  font-size: 2.1rem;
+  color: var(--ink);
+  margin: 0.8rem 0 1.5rem;
+}
+
+.about-lead {
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin-bottom: 2.5rem;
+}
+
+.about-block {
+  margin-bottom: 2rem;
+}
+
+.about-block h2 {
+  font-size: 1.05rem;
+  color: var(--ink);
+  margin-bottom: 0.5rem;
+}
+
+.about-block p {
+  font-size: 0.95rem;
+}
